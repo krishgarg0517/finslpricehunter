@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PriceHunter - Flask Price Comparison Application
 
 A modern Flask-based web application that compares prices across Amazon and Flipkart with a beautiful dark-themed UI.
@@ -144,3 +145,6 @@ If you encounter issues:
 4. Ensure internet connectivity for scraping
 
 The application is now fully functional and ready for local testing!
+=======
+# finslpricehunter
+>>>>>>> e7bb8848b73462c92a37a9e17e1e7371fbe4882a
