@@ -88,7 +88,7 @@ def debug_amazon_page():
             
             # Get page HTML and analyze
             html = page.content()
-            soup = BeautifulSoup(html, 'lxml')
+            soup = BeautifulSoup(html, "html.parser")
             
             print(f"\n📊 HTML Analysis:")
             print(f"  Total HTML length: {len(html)} characters")

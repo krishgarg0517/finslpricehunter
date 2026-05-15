@@ -91,7 +91,7 @@ class AmazonScraper(BaseScraper):
             )
             if resp.status_code == 200 and len(resp.text) > 5000:
                 print("✅ Amazon: ScraperAPI returned valid HTML")
-                return BeautifulSoup(resp.text, "lxml")
+                return BeautifulSoup(resp.text, "html.parser")
             else:
                 print(f"⚠️  Amazon: ScraperAPI returned status {resp.status_code}")
         except Exception as e:

@@ -61,7 +61,7 @@ class BaseScraper:
                 html = page.content()
                 browser.close()
 
-                return BeautifulSoup(html, "lxml")
+                return BeautifulSoup(html, "html.parser")
 
         except Exception as e:
             print("Error:", e)
